@@ -4,11 +4,15 @@ A collection of responsive web design projects built using HTML, CSS, JavaScript
 
 ## Projects
 
-- Portfolio Website
-- Restaurant Website
-- Travel Website
+- Amazon Clone
 - Calculator
-- E-Commerce Landing Page
+- Currency Converter
+- RPSs Game
+- Stopwatch
+- Student Help Code Site Design
+- Tic Tac Toe Game
+- TravelHub Site Design
+
 
 ## Technologies
 
